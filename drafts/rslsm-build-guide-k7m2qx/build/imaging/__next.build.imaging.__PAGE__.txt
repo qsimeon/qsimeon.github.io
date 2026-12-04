@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[4953,["953","static/chunks/953-19b8673f6db36cf9.js","816","static/chunks/app/build/imaging/page-cccde395546a32b2.js"],""]
+3:I[8277,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl document narrow","children":[["$","p",null,{"className":"eyebrow","children":["Part ",3]}],["$","h1",null,{"children":"Imaging path"}],["$","p",null,{"className":"lead","children":"Build the detection optical path with objectives, relays and high-speed cameras. Fluorescence travels from the sample through the detection objective and relay to the remote-refocusing module. The emission relay divides the image between two cameras."}],["$","p",null,{"children":"The article includes detection assembly and alignment. Optical validation with fluorescent beads is identified in Figure 1."}],["$","$L2",null,{"href":"/build/#imaging","children":"Read this part in the build overview"}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ZsXufN4bioVkObwnkb9pD"}
+5:null

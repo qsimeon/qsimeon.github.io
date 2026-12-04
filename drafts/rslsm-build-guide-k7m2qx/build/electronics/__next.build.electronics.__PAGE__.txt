@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[4953,["953","static/chunks/953-19b8673f6db36cf9.js","741","static/chunks/app/build/electronics/page-cccde395546a32b2.js"],""]
+3:I[8277,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl document narrow","children":[["$","p",null,{"className":"eyebrow","children":["Part ",4]}],["$","h1",null,{"children":"Calibration and synchronization"}],["$","p",null,{"className":"lead","children":"Coordinate the scan waveforms, laser pulses and camera triggers so that illumination and detection follow the same focal plane. Calibrate the piezo motion and synchronize the light sheet across the scan."}],["$","p",null,{"children":"The article is in preparation. The wiring map, piezo calibration and light-sheet synchronization procedure need completion."}],["$","$L2",null,{"href":"/build/#calibration","children":"Read this part in the build overview"}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ZsXufN4bioVkObwnkb9pD"}
+5:null

@@ -1,0 +1,203 @@
+1:"$Sreact.fragment"
+2:I[4953,["953","static/chunks/953-19b8673f6db36cf9.js","310","static/chunks/310-3202e2125be6fdcc.js","974","static/chunks/app/page-a39f38187cffc33b.js"],""]
+3:I[7048,[],""]
+4:I[5214,[],""]
+c:I[7956,[],"default",1]
+:HL["/drafts/rslsm-build-guide-k7m2qx/_next/static/css/57984bf568388149.css","style"]
+5:T232e,<svg id="inline-figure-1" role="img" aria-labelledby="figure-1-title figure-1-description" viewBox="0 0 1000 1130" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<title id="figure-1-title">Procedure overview</title><desc id="figure-1-description">Six procedure parts with their current documentation status.</desc><defs>
+ <marker id="figure-1-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+ <marker id="figure-1-arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#888"/></marker>
+</defs>
+<style>
+ #inline-figure-1 .part{fill:#f7f7f7;stroke:#333;stroke-width:1.4}
+ #inline-figure-1 .pt{font-size:19px;font-weight:bold}
+ #inline-figure-1 .ps{font-size:15px;fill:#555}
+ #inline-figure-1 .sb{stroke-width:1.1;rx:5}
+ #inline-figure-1 .sw{fill:#e3f1e5;stroke:#6a9f72}
+ #inline-figure-1 .sp{fill:#fdf0d2;stroke:#c99a2e}
+ #inline-figure-1 .se{fill:#fff;stroke:#888;stroke-dasharray:5 3}
+ #inline-figure-1 .t{font-size:15.5px}
+ #inline-figure-1 .tc{font-size:14px;fill:#444}
+ #inline-figure-1 .ln{stroke:#333;stroke-width:1.6;fill:none}
+ #inline-figure-1 .lg{stroke:#888;stroke-width:1.4;fill:none;stroke-dasharray:6 4}
+ #inline-figure-1 .ck{fill:#fff;stroke:#2f6f9f;stroke-width:1.4}
+ #inline-figure-1 .ckt{font-size:14px;fill:#1f4f78}
+</style>
+
+<!-- Part 1 -->
+<rect class="part" x="10" y="10" width="980" height="150" rx="8"/>
+<text class="pt" x="26" y="38">1  Siting and preparatory assembly</text>
+<text class="ps" x="26" y="58">Steps 1 to 14   ·   Timing to be measured</text>
+<rect class="sb sw" x="26" y="72" width="228" height="72"/><text class="t" x="38" y="100">Room layout and</text><text class="t" x="38" y="120">optical table</text>
+<rect class="sb sw" x="266" y="72" width="228" height="72"/><text class="t" x="278" y="100">Sample position and</text><text class="t" x="278" y="120">system axes</text>
+<rect class="sb sw" x="506" y="72" width="228" height="72"/><text class="t" x="518" y="100">Computing and control</text><text class="t" x="518" y="120">infrastructure</text>
+<rect class="sb sw" x="746" y="72" width="228" height="72"/><text class="t" x="758" y="100">Alignment tooling</text><text class="tc" x="758" y="122">laser, beam expander, shearing</text><text class="tc" x="758" y="138">interferometer</text>
+
+<!-- arrows from P1 -->
+<path class="ln" d="M380 160 L380 178 L250 178 L250 196" marker-end="url(#figure-1-ar)"/>
+<path class="ln" d="M380 178 L750 178 L750 196" marker-end="url(#figure-1-ar)"/>
+<text class="tc" x="400" y="174">both arms are aligned to the shared sample position and axes</text>
+
+<!-- Part 2 -->
+<rect class="part" x="10" y="200" width="480" height="330" rx="8"/>
+<text class="pt" x="26" y="228">2  Illumination path</text>
+<text class="ps" x="26" y="248">Steps 15 to 33   ·   Timing to be measured</text>
+<rect class="sb sw" x="26" y="262" width="448" height="40"/><text class="t" x="38" y="288">Laser coupling into single-mode fiber</text>
+<rect class="sb sw" x="26" y="310" width="448" height="40"/><text class="t" x="38" y="336">Establishing the illumination axis</text>
+<rect class="sb sw" x="26" y="358" width="448" height="40"/><text class="t" x="38" y="384">Beam shaping and pupil relay (Powell lens to galvo)</text>
+<rect class="sb sw" x="26" y="406" width="448" height="40"/><text class="t" x="38" y="432">Sheet formation and delivery (scan lens, mask, OL4)</text>
+<rect class="sb se" x="26" y="456" width="448" height="62"/><text class="t" x="38" y="480">If we document rsLSM 1.2: option A standard galvo,</text><text class="t" x="38" y="502">option B resonant galvo (modular scan engine)</text>
+
+<!-- Part 3 -->
+<rect class="part" x="510" y="200" width="480" height="330" rx="8"/>
+<text class="pt" x="526" y="228">3  Imaging path</text>
+<text class="ps" x="526" y="248">Steps 38 to 67   ·   Timing to be measured</text>
+<rect class="sb sw" x="526" y="262" width="448" height="40"/><text class="t" x="538" y="288">Detection objective (OL1) and sample stage</text>
+<rect class="sb sw" x="526" y="310" width="448" height="40"/><text class="t" x="538" y="336">Detection relay (L1, L2) to the beamsplitter</text>
+<rect class="sb sw" x="526" y="358" width="448" height="40"/><text class="t" x="538" y="384">Remote refocusing module (OL2, piezo mirror)</text>
+<rect class="sb sw" x="526" y="406" width="448" height="40"/><text class="t" x="538" y="432">Emission relay and dual-camera detection</text>
+<rect class="ck" x="526" y="456" width="448" height="62" rx="5"/><text class="ckt" x="538" y="480">Checkpoint: optical validation of the assembled</text><text class="ckt" x="538" y="502">paths with fluorescent beads</text>
+
+<!-- converge to P4 -->
+<path class="ln" d="M250 530 L250 552 L500 552 L500 572" marker-end="url(#figure-1-ar)"/>
+<path class="ln" d="M750 530 L750 552 L500 552"/>
+
+<!-- Part 4 -->
+<rect class="part" x="10" y="576" width="980" height="128" rx="8"/>
+<text class="pt" x="26" y="604">4  Calibration and synchronization of the scanning systems</text>
+<text class="ps" x="26" y="624">Step 64 onward   ·   Timing to be measured</text>
+<rect class="sb sp" x="26" y="638" width="310" height="52"/><text class="t" x="38" y="660">Control system deployment</text><text class="tc" x="38" y="680">wiring map still to write</text>
+<rect class="sb se" x="346" y="638" width="310" height="52"/><text class="t" x="358" y="660">Piezo metrology and calibration</text><text class="tc" x="358" y="680">line camera and target</text>
+<rect class="sb se" x="666" y="638" width="308" height="52"/><text class="t" x="678" y="660">Light-sheet synchronization</text><text class="tc" x="678" y="680">laser timing across the scan</text>
+
+<path class="ln" d="M660 704 L660 734" marker-end="url(#figure-1-ar)"/>
+
+<!-- Part 5 -->
+<rect class="part" x="10" y="738" width="980" height="170" rx="8"/>
+<text class="pt" x="26" y="766">5  Acquisition of whole-brain voltage imaging datasets</text>
+<text class="ps" x="26" y="786">Steps 65 to 74   ·   Timing 5 to 7 d per experiment</text>
+<rect class="sb sw" x="26" y="800" width="430" height="94"/><text class="t" x="38" y="824">Sample preparation, steps 65 to 71</text><text class="tc" x="38" y="846">fish lines, dye staining, paralysis, mounting.</text><text class="tc" x="38" y="864">Runs alongside the build. Stain close to imaging</text><text class="tc" x="38" y="882">(CRITICAL note after step 67).</text>
+<rect class="sb sp" x="530" y="800" width="444" height="52"/><text class="t" x="542" y="822">Spontaneous activity acquisition, steps 72 to 74</text><text class="tc" x="542" y="842">camera configuration and further steps to write</text>
+<rect class="ck" x="530" y="860" width="444" height="36" rx="5"/><text class="ckt" x="542" y="884">Checkpoint: dropped frames near 0.05% (step 74)</text>
+<path class="ln" d="M456 826 L526 826" marker-end="url(#figure-1-ar)"/>
+
+<path class="ln" d="M500 908 L500 938" marker-end="url(#figure-1-ar)"/>
+
+<!-- Part 6 -->
+<rect class="part" x="10" y="942" width="980" height="150" rx="8"/>
+<text class="pt" x="26" y="970">6  Image post-processing and analysis</text>
+<text class="ps" x="26" y="990">Steps 75 to 78   ·   Timing to be measured</text>
+<rect class="sb sp" x="26" y="1004" width="228" height="74"/><text class="t" x="38" y="1028">Pre-processing</text><text class="tc" x="38" y="1048">parse planes, repair dropped</text><text class="tc" x="38" y="1064">frames, merge cameras</text>
+<rect class="sb se" x="270" y="1004" width="228" height="74"/><text class="t" x="282" y="1028">Motion correction</text><text class="tc" x="282" y="1048">rigid, per plane</text><text class="tc" x="282" y="1064">(NoRMCorre)</text>
+<rect class="sb se" x="514" y="1004" width="228" height="74"/><text class="t" x="526" y="1028">Segmentation</text><text class="tc" x="526" y="1048">custom Cellpose model,</text><text class="tc" x="526" y="1064">manual correction</text>
+<rect class="sb se" x="758" y="1004" width="216" height="74"/><text class="t" x="770" y="1028">Traces and spikes</text><text class="tc" x="770" y="1048">VolPy extraction, stripe-</text><text class="tc" x="770" y="1064">artifact exclusion</text>
+<path class="ln" d="M254 1041 L268 1041" marker-end="url(#figure-1-ar)"/>
+<path class="ln" d="M498 1041 L512 1041" marker-end="url(#figure-1-ar)"/>
+<path class="ln" d="M742 1041 L756 1041" marker-end="url(#figure-1-ar)"/>
+
+<!-- legend -->
+<rect class="sb sw" x="26" y="1104" width="26" height="16"/><text class="tc" x="58" y="1117">written in the draft</text>
+<rect class="sb sp" x="220" y="1104" width="26" height="16"/><text class="tc" x="252" y="1117">partial</text>
+<rect class="sb se" x="330" y="1104" width="26" height="16"/><text class="tc" x="362" y="1117">not yet written</text>
+<rect class="ck" x="500" y="1104" width="26" height="16" rx="3"/><text class="tc" x="532" y="1117">checkpoint stated in the draft</text>
+</svg>
+0:{"P":null,"c":["","figures",""],"q":"","i":false,"f":[[["",{"children":["figures",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/drafts/rslsm-build-guide-k7m2qx/_next/static/css/57984bf568388149.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"font-sans bg-primary-bg text-text-light antialiased","children":[["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl","children":[["$","a",null,{"href":"#main","className":"skip-link","children":"Skip to content"}],["$","div",null,{"className":"header-row","children":[["$","$L2",null,{"href":"/","className":"wordmark","children":["rsLSM ",["$","span",null,{"children":"v1.1"}]]}],["$","nav",null,{"aria-label":"Main navigation","children":[["$","$L2",null,{"href":"/build/","children":"Build"}],["$","$L2",null,{"href":"/figures/","children":"Figures"}],["$","$L2",null,{"href":"/bom/","children":"Parts list"}],["$","$L2",null,{"href":"/about/","children":"About"}]]}]]}]]}]}],["$","main",null,{"id":"main","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl","children":[["$","p",null,{"children":"Boyden Lab, MIT. rsLSM v1.1 build documentation."}],["$","p",null,{"children":"Nature Protocols article in preparation."}]]}]}]]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl document","children":[["$","p",null,{"className":"eyebrow","children":"Article in preparation"}],["$","h1",null,{"children":"Figures"}],["$","p",null,{"className":"lead","children":"The procedure overview connects the six article parts. The optical diagram shows how light reaches the sample and returns to the cameras."}],["$","p",null,{"children":"Both diagrams are article layout drafts. Their annotations describe the writing plan and proposed design changes, and require builder review."}],["$","figure",null,{"id":"figure-1","className":"article-figure","children":[["$","div",null,{"className":"figure-scroll","tabIndex":0,"role":"region","aria-label":"Procedure diagram","dangerouslySetInnerHTML":{"__html":"$5"}}],"$L6"]}],"$L7","$L8"]}],null,"$L9"]}],{},null,false,null]},null,false,"$@a"]},null,false,null],"$Lb",false]],"m":"$undefined","G":["$c",[]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ZsXufN4bioVkObwnkb9pD"}
+f:I[4310,["310","static/chunks/310-3202e2125be6fdcc.js","932","static/chunks/app/figures/page-83249b9d19104ea2.js"],"Image"]
+10:I[8277,[],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:I[8277,[],"ViewportBoundary"]
+16:I[8277,[],"MetadataBoundary"]
+6:["$","figcaption",null,{"children":"Figure 1. Procedure overview. The colors describe the writing status in the article outline. Step numbers, timing estimates and checkpoints are draft annotations awaiting builder review."}]
+d:T21c5,<svg id="inline-figure-2" role="img" aria-labelledby="figure-2-title figure-2-description" viewBox="0 0 1000 470" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+<title id="figure-2-title">Light path and control</title><desc id="figure-2-description">Illumination, detection, remote refocusing, cameras, sample and controller. The dashed outline identifies proposed v1.2 changes.</desc><defs>
+ <marker id="figure-2-ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f8a5a"/></marker>
+ <marker id="figure-2-ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c47a12"/></marker>
+</defs>
+<style>
+ #inline-figure-2 .el{fill:#fff;stroke:#333;stroke-width:1.2}
+ #inline-figure-2 .ei{stroke:#2f8a5a}
+ #inline-figure-2 .ed{stroke:#c47a12}
+ #inline-figure-2 .x{font-size:14.5px}
+ #inline-figure-2 .xs{font-size:13px;fill:#555}
+ #inline-figure-2 .ip{stroke:#2f8a5a;stroke-width:2.4;fill:none}
+ #inline-figure-2 .dp{stroke:#c47a12;stroke-width:2.4;fill:none}
+ #inline-figure-2 .cp{stroke:#777;stroke-width:1.2;fill:none;stroke-dasharray:4 3}
+ #inline-figure-2 .num{fill:#222}
+ #inline-figure-2 .numt{fill:#fff;font-size:13px;font-weight:bold}
+ #inline-figure-2 .grp{fill:none;stroke:#999;stroke-dasharray:6 4;stroke-width:1.1}
+</style>
+<!-- illumination row -->
+<g>
+<rect class="el ei" x="8" y="40" width="74" height="46" rx="4"/><text class="x" x="14" y="60">515 nm</text><text class="x" x="14" y="78">laser</text>
+<rect class="el ei" x="98" y="40" width="74" height="46" rx="4"/><text class="x" x="104" y="60">single-</text><text class="x" x="104" y="78">mode fiber</text>
+<rect class="el ei" x="188" y="40" width="74" height="46" rx="4"/><text class="x" x="194" y="60">collima-</text><text class="x" x="194" y="78">tion</text>
+<rect class="el ei" x="278" y="40" width="74" height="46" rx="4"/><text class="x" x="284" y="60">Powell</text><text class="x" x="284" y="78">lens</text>
+<rect class="el ei" x="368" y="40" width="80" height="46" rx="4"/><text class="x" x="374" y="60">4f relay</text><text class="x" x="374" y="78">L8, L7</text>
+<rect class="el ei" x="464" y="40" width="74" height="46" rx="4"/><text class="x" x="470" y="60">galvo</text><text class="x" x="470" y="78">at pupil</text>
+<rect class="el ei" x="554" y="40" width="74" height="46" rx="4"/><text class="x" x="560" y="60">scan lens</text><text class="x" x="560" y="78">L6</text>
+<rect class="el ei" x="644" y="40" width="74" height="46" rx="4"/><text class="x" x="650" y="60">eye mask</text><text class="x" x="650" y="78">image I7</text>
+<rect class="el ei" x="734" y="40" width="74" height="46" rx="4"/><text class="x" x="740" y="60">tube lens</text><text class="x" x="740" y="78">L5</text>
+<rect class="el ei" x="824" y="40" width="74" height="46" rx="4"/><text class="x" x="830" y="60">OL4</text><text class="x" x="830" y="78">4×</text>
+<path class="ip" d="M82 63 L96 63 M172 63 L186 63 M262 63 L276 63 M352 63 L366 63 M448 63 L462 63 M538 63 L552 63 M628 63 L642 63 M718 63 L732 63 M808 63 L822 63"/>
+<path class="ip" d="M898 63 L944 63 L944 150" marker-end="url(#figure-2-ai)"/>
+<rect class="grp" x="180" y="28" width="546" height="70" rx="6"/>
+<text class="xs" x="184" y="22">rsLSM 1.2 modular scan engine: collimation, sheet formation, one or two galvos, mask</text>
+<circle class="num" cx="20" cy="102" r="11"/><text class="numt" x="16" y="107">1</text><text class="xs" x="36" y="107">illumination arm</text>
+</g>
+<!-- sample -->
+<rect class="el" x="880" y="156" width="112" height="62" rx="6"/><text class="x" x="888" y="178">larva in</text><text class="x" x="888" y="196">agarose,</text><text class="x" x="888" y="213">3-axis stage</text>
+<circle class="num" cx="982" cy="150" r="11"/><text class="numt" x="978" y="155">5</text>
+<!-- detection row (right to left) -->
+<rect class="el ed" x="760" y="164" width="100" height="46" rx="4"/><text class="x" x="766" y="184">OL1 20×</text><text class="x" x="766" y="202">NA 1.0, water</text>
+<rect class="el ed" x="640" y="164" width="100" height="46" rx="4"/><text class="x" x="646" y="184">tube lenses</text><text class="x" x="646" y="202">L1, L2</text>
+<rect class="el ed" x="520" y="164" width="100" height="46" rx="4"/><text class="x" x="526" y="184">polarizing</text><text class="x" x="526" y="202">beamsplitter</text>
+<path class="dp" d="M880 187 L862 187" marker-end="url(#figure-2-ad)"/>
+<path class="dp" d="M760 187 L742 187" marker-end="url(#figure-2-ad)"/>
+<path class="dp" d="M640 187 L622 187" marker-end="url(#figure-2-ad)"/>
+<circle class="num" cx="860" cy="152" r="11"/><text class="numt" x="856" y="157">2</text><text class="xs" x="843" y="157" text-anchor="end">detection arm</text>
+<!-- remote module below PBS -->
+<rect class="el ed" x="520" y="250" width="100" height="36" rx="4"/><text class="x" x="526" y="273">quarter-wave</text>
+<rect class="el ed" x="520" y="300" width="100" height="46" rx="4"/><text class="x" x="526" y="320">OL2 20×</text><text class="x" x="526" y="338">NA 0.8, air</text>
+<rect class="el ed" x="520" y="360" width="100" height="46" rx="4"/><text class="x" x="526" y="380">mirror on</text><text class="x" x="526" y="398">piezo bender</text>
+<path class="dp" d="M560 210 L560 248" marker-end="url(#figure-2-ad)"/>
+<path class="dp" d="M580 248 L580 212" marker-end="url(#figure-2-ad)"/>
+<path class="dp" d="M560 286 L560 298" marker-end="url(#figure-2-ad)"/><path class="dp" d="M560 346 L560 358" marker-end="url(#figure-2-ad)"/><path class="dp" d="M584 358 L584 348" marker-end="url(#figure-2-ad)"/><path class="dp" d="M584 298 L584 288" marker-end="url(#figure-2-ad)"/>
+<text class="xs" x="630" y="300">double pass rotates</text><text class="xs" x="630" y="316">polarization, so light</text><text class="xs" x="630" y="332">returns through the</text><text class="xs" x="630" y="348">beamsplitter</text>
+<circle class="num" cx="634" cy="380" r="11"/><text class="numt" x="630" y="385">3</text><text class="xs" x="650" y="385">remote refocusing</text>
+<!-- emission relay -->
+<rect class="el ed" x="400" y="164" width="100" height="46" rx="4"/><text class="x" x="406" y="184">tube lens</text><text class="x" x="406" y="202">L3</text>
+<rect class="el ed" x="280" y="164" width="100" height="46" rx="4"/><text class="x" x="286" y="184">knife-edge</text><text class="x" x="286" y="202">mirror, I4</text>
+<path class="dp" d="M520 187 L502 187" marker-end="url(#figure-2-ad)"/>
+<path class="dp" d="M400 187 L382 187" marker-end="url(#figure-2-ad)"/>
+<rect class="el ed" x="140" y="120" width="120" height="46" rx="4"/><text class="x" x="146" y="140">L4(1), OL3(1)</text><text class="x" x="146" y="158">relay</text>
+<rect class="el ed" x="140" y="210" width="120" height="46" rx="4"/><text class="x" x="146" y="230">L4(2), OL3(2)</text><text class="x" x="146" y="248">relay</text>
+<rect class="el ed" x="10" y="120" width="110" height="46" rx="4"/><text class="x" x="16" y="140">camera 1</text><text class="xs" x="16" y="158">half image</text>
+<rect class="el ed" x="10" y="210" width="110" height="46" rx="4"/><text class="x" x="16" y="230">camera 2</text><text class="xs" x="16" y="248">half image</text>
+<path class="dp" d="M280 180 L262 150" marker-end="url(#figure-2-ad)"/>
+<path class="dp" d="M280 194 L262 226" marker-end="url(#figure-2-ad)"/>
+<path class="dp" d="M140 143 L122 143" marker-end="url(#figure-2-ad)"/>
+<path class="dp" d="M140 233 L122 233" marker-end="url(#figure-2-ad)"/>
+<circle class="num" cx="282" cy="236" r="11"/><text class="numt" x="278" y="241">4</text><text class="xs" x="298" y="241">emission relay and dual cameras</text>
+<!-- control -->
+<rect class="el" x="10" y="330" width="330" height="76" rx="6"/>
+<text class="x" x="20" y="352">real-time FPGA controller (CompactRIO)</text>
+<text class="xs" x="20" y="372">piezo and galvo waveforms, laser pulses,</text>
+<text class="xs" x="20" y="390">camera triggers, 4 µs precision</text>
+<circle class="num" cx="330" cy="330" r="11"/><text class="numt" x="326" y="335">6</text>
+<g fill="#777"><circle cx="76" cy="44" r="5"/><circle cx="532" cy="44" r="5"/><circle cx="614" cy="364" r="5"/><circle cx="114" cy="124" r="5"/><circle cx="114" cy="214" r="5"/></g>
+<!-- legend -->
+<path class="ip" d="M10 448 L50 448"/><text class="xs" x="56" y="452">illumination (515 nm)</text>
+<path class="dp" d="M230 448 L270 448"/><text class="xs" x="276" y="452">fluorescence</text>
+<circle cx="406" cy="448" r="5" fill="#777"/><text class="xs" x="418" y="452">driven by the controller (6): laser, galvo, piezo, cameras</text>
+</svg>
+7:["$","figure",null,{"id":"figure-2a","className":"article-figure","children":[["$","div",null,{"className":"figure-scroll","tabIndex":0,"role":"region","aria-label":"Light-path diagram","dangerouslySetInnerHTML":{"__html":"$d"}}],"$Le"]}]
+8:["$","section",null,{"className":"document-section","children":[["$","h2",null,{"children":"Version 1.1 CAD"}],["$","figure",null,{"className":"build-image","children":[["$","a",null,{"href":"/drafts/rslsm-build-guide-k7m2qx/cad/renders/isometric-main.png","children":["$","$Lf",null,{"src":"/drafts/rslsm-build-guide-k7m2qx/cad/renders/isometric-main.png","alt":"Full-table rsLSM v1.1 CAD render.","width":1600,"height":1200,"sizes":"(max-width: 760px) 100vw, 720px","priority":false}]}],["$","figcaption",null,{"children":"Full-table rsLSM v1.1 CAD render."}]]}],["$","div",null,{"className":"render-grid","children":[["$","figure",null,{"className":"build-image","children":[["$","a",null,{"href":"/drafts/rslsm-build-guide-k7m2qx/cad/subsystems/laser-launch.png","children":["$","$Lf",null,{"src":"/drafts/rslsm-build-guide-k7m2qx/cad/subsystems/laser-launch.png","alt":"Laser launch assembly.","width":1600,"height":1200,"sizes":"(max-width: 760px) 100vw, 720px","priority":false}]}],["$","figcaption",null,{"children":"Laser launch assembly."}]]}],["$","figure",null,{"className":"build-image","children":[["$","a",null,{"href":"/drafts/rslsm-build-guide-k7m2qx/cad/subsystems/illumination-path.png","children":["$","$Lf",null,{"src":"/drafts/rslsm-build-guide-k7m2qx/cad/subsystems/illumination-path.png","alt":"Illumination path.","width":1600,"height":1200,"sizes":"(max-width: 760px) 100vw, 720px","priority":false}]}],["$","figcaption",null,{"children":"Illumination path."}]]}],["$","figure",null,{"className":"build-image","children":[["$","a",null,{"href":"/drafts/rslsm-build-guide-k7m2qx/cad/subsystems/imaging-path.png","children":["$","$Lf",null,{"src":"/drafts/rslsm-build-guide-k7m2qx/cad/subsystems/imaging-path.png","alt":"Imaging path.","width":1600,"height":1200,"sizes":"(max-width: 760px) 100vw, 720px","priority":false}]}],["$","figcaption",null,{"children":"Imaging path."}]]}],["$","figure",null,{"className":"build-image","children":[["$","a",null,{"href":"/drafts/rslsm-build-guide-k7m2qx/cad/subsystems/sample-positioner.png","children":["$","$Lf",null,{"src":"/drafts/rslsm-build-guide-k7m2qx/cad/subsystems/sample-positioner.png","alt":"Sample positioner.","width":1600,"height":1200,"sizes":"(max-width: 760px) 100vw, 720px","priority":false}]}],["$","figcaption",null,{"children":"Sample positioner."}]]}]]}]]}]
+9:["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]
+13:[]
+a:"$W13"
+b:["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","div",null,{"hidden":true,"children":["$","$L16",null,{"children":["$","$11",null,{"name":"Next.Metadata","children":"$L17"}]}]}],null]}]
+e:["$","figcaption",null,{"children":"Figure 2a. Light path and control. The numbered circles identify optical and control subsystems, not procedure parts. The dashed outline marks proposed v1.2 changes. Optical labels and timing annotations await builder review."}]
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+12:null
+17:[["$","title","0",{"children":"Figures | rsLSM v1.1"}],["$","meta","1",{"name":"description","content":"Boyden Lab documentation of a remote-scanning light-sheet microscope for whole-brain voltage imaging in larval zebrafish."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]]

@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[4953,["953","static/chunks/953-19b8673f6db36cf9.js","264","static/chunks/app/build/design/page-cccde395546a32b2.js"],""]
+3:I[8277,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl document narrow","children":[["$","p",null,{"className":"eyebrow","children":["Part ",1]}],["$","h1",null,{"children":"Siting and preparatory assembly"}],["$","p",null,{"className":"lead","children":"Set the room layout, optical table and shared sample position. Establish the system axes before assembling the illumination and imaging paths. Prepare the computing, control and alignment equipment."}],["$","p",null,{"children":"The article includes preparatory assembly. Build timing remains to be measured."}],["$","$L2",null,{"href":"/build/#siting","children":"Read this part in the build overview"}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ZsXufN4bioVkObwnkb9pD"}
+5:null

@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[4953,["953","static/chunks/953-19b8673f6db36cf9.js","752","static/chunks/app/resources/page-cccde395546a32b2.js"],""]
+3:I[8277,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl document narrow","children":[["$","h1",null,{"children":"Resources"}],["$","p",null,{"className":"lead","children":"Build figures, CAD renders and the catalogued parts are available in this preview."}],["$","ul",null,{"className":"reference-list","children":[["$","li",null,{"children":["$","$L2",null,{"href":"/figures/","children":"Procedure and optical figures"}]}],["$","li",null,{"children":["$","$L2",null,{"href":"/cad/","children":"CAD renders"}]}],["$","li",null,{"children":["$","$L2",null,{"href":"/bom/","children":"Parts list and CSV export"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://dspace.mit.edu/handle/1721.1/156979","children":"Zeguan Wang’s doctoral thesis at MIT DSpace"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://doi.org/10.1101/2023.12.15.571964","children":"Original rsLSM preprint"}]}]]}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ZsXufN4bioVkObwnkb9pD"}
+5:null

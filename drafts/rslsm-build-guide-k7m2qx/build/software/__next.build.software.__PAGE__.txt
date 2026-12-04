@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[4953,["953","static/chunks/953-19b8673f6db36cf9.js","655","static/chunks/app/build/software/page-cccde395546a32b2.js"],""]
+3:I[8277,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl document narrow","children":[["$","p",null,{"className":"eyebrow","children":["Part ",6]}],["$","h1",null,{"children":"Post-processing and analysis"}],["$","p",null,{"className":"lead","children":"Parse the acquired planes, repair dropped frames and merge the camera images. Motion correction precedes segmentation, voltage-trace extraction and spike analysis. The article outline names NoRMCorre, a custom Cellpose model and VolPy for these steps."}],["$","p",null,{"children":"The analysis procedure is in preparation. Figure 1 shows the intended processing sequence and documentation status."}],["$","$L2",null,{"href":"/build/#analysis","children":"Read this part in the build overview"}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ZsXufN4bioVkObwnkb9pD"}
+5:null

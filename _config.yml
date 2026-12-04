@@ -59,6 +59,13 @@ permalink: /:categories/:title/
 include:
   - _pages
   - files
+  # Next static exports: Jekyll matches nested entries by basename.
+  - "_buildManifest.js"
+  - "_global-error"
+  - "_next"
+  - "_not-found"
+  - "_ssgManifest.js"
+  - "__next*"
 exclude:
   - README.md
   - STATUS.md

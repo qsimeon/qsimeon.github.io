@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[4953,["953","static/chunks/953-19b8673f6db36cf9.js","985","static/chunks/app/build/illumination/page-cccde395546a32b2.js"],""]
+3:I[8277,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl document narrow","children":[["$","p",null,{"className":"eyebrow","children":["Part ",2]}],["$","h1",null,{"children":"Illumination path"}],["$","p",null,{"className":"lead","children":"Assemble the laser illumination system for remote-scanning light-sheet microscopy. Couple the laser into single-mode fiber, establish the illumination axis, shape the beam and relay it to the scanner. The scan lens, mask and illumination objective deliver the sheet to the sample."}],["$","p",null,{"children":"The article includes optical assembly and alignment. Figure 2a identifies the proposed v1.2 modular scan engine separately."}],["$","$L2",null,{"href":"/build/#illumination","children":"Read this part in the build overview"}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ZsXufN4bioVkObwnkb9pD"}
+5:null
