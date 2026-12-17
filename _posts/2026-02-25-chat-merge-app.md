@@ -21,7 +21,7 @@ I should be upfront: this is an experiment with an idea, and I'm not shipping it
 
 The naive approach would be message concatenation, which dumps all messages from both chats into one long thread. The problem is obvious once you try it. Context windows explode, redundant content appears everywhere, and the model receives a wall of text with no structure, so the approach doesn't scale.
 
-ChatMerge instead gives every conversation its own Pinecone vector namespace. As you chat, each message is embedded (with OpenAI's `text-embedding-3-small`) and stored asynchronously. The vector database grows with the conversation, so it acts as a dynamic memory that evolves as the discussion deepens.
+ChatMerge instead gives every conversation its own Pinecone vector namespace. As you chat, each message is embedded as a 768-dimension vector (with OpenAI's `text-embedding-3-small`, or Google's `gemini-embedding-001` if you only have a Gemini key) and stored asynchronously. The vector database grows with the conversation, so it acts as a dynamic memory that evolves as the discussion deepens.
 
 When you merge two chats, their namespaces are *fused*. For each vector in the second namespace, the app computes cosine similarity against every vector in the first. If the best match exceeds a similarity threshold, the two vectors are averaged together, with their embeddings blended and their metadata merged. If they're semantically distinct, both survive. The result holds somewhere between `max(|A|, |B|)` and `|A| + |B|` vectors. The more the conversations overlapped, the more compression you get.
 
@@ -31,13 +31,13 @@ The [demo video](https://github.com/qsimeon/chat-merge-app/blob/main/demo.mov) s
 
 ## Multi-provider support
 
-The app also supports multiple providers: OpenAI (GPT-4o, o4-mini, o3), Anthropic (Claude Sonnet 4, Haiku 4, Opus 4), and Google Gemini (2.0 Flash, 1.5 Pro, 1.5 Flash). That support was a side goal of the project. I just wanted people to be able to use whichever model they prefer. Every provider streams through SSE (server-sent events), and every one supports file and image uploads.
+The app also supports multiple providers: OpenAI (GPT-4o, o4-mini, o3), Anthropic (Claude Sonnet 4.6, Opus 4.6, Haiku 4.5), and Google Gemini (2.5 Flash, 2.5 Pro, 2.0 Flash). That support was a side goal of the project. I just wanted people to be able to use whichever model they prefer. Every provider streams through SSE (server-sent events), and every one supports file and image uploads.
 
 Building multi-provider streaming taught me a lot on its own, though. Every provider has quirks. Anthropic and Gemini both require a conversation to start with a user message. OpenAI's o-series reasoning models reject a `temperature` parameter and need the `developer` role instead of `system`. Gemini's current SDK is `google-genai`, since the older `google-generativeai` is deprecated. None of this is documented in one place.
 
 ## Your keys, your conversations
 
-You bring your own API keys. The app stores them on the server, encrypted with Fernet symmetric encryption. They power your conversations and serve no other purpose in the app. This is a demo without enterprise guarantees, so if you'd rather not trust the deployment, clone the repo and run it locally. The whole thing is open source, with a backend small enough to audit in an afternoon.
+You bring your own API keys. They stay in your browser and travel with each request, and the server never stores them. They power your conversations and serve no other purpose in the app. This is a demo without enterprise guarantees, so if you'd rather not trust the deployment, clone the repo and run it locally. The whole thing is open source, with a backend small enough to audit in an afternoon.
 
 ## Deployment
 
