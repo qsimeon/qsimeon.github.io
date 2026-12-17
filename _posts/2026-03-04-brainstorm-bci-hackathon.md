@@ -21,7 +21,7 @@ Accuracy is only part of the challenge. The model must run on **edge hardware**,
 | Prediction Lag | 25% | `exp(-6 × lag_ms / 500) × 25` |
 | Model Size (MB) | 25% | `exp(-4 × size_mb / 5) × 25` |
 
-The exponential penalties on lag and size are steep on purpose. A 5 MB model instead of 1 MB costs ~12 points, and a 50ms lag instead of 10ms costs ~8 points. Every engineering decision therefore has to be weighed against all three metrics, with accuracy as only one of them.
+The exponential penalties on lag and size are steep on purpose. A 5 MB model instead of 1 MB costs ~11 points, and a 50ms lag instead of 10ms costs ~8 points. Every engineering decision therefore has to be weighed against all three metrics, with accuracy as only one of them.
 
 The task adds one hard constraint, **strict causal inference**, because a real BCI cannot see the future. The evaluation harness feeds data one sample at a time. A model can keep a buffer of past samples but cannot use future data points or bidirectional filters.
 

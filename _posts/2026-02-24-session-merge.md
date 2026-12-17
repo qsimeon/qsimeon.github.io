@@ -1,7 +1,7 @@
 ---
 title: "session-merge: Fixing Claude Code's Split Session Problem"
 date: 2026-02-24
-permalink: /session-merge/
+permalink: /blog/session-merge/
 tags: [claude-code, tools, developer-experience]
 excerpt: "Claude Code sessions silently fragment when you cd between directories or exit and resume. I built session-merge to detect split sessions and merge them back into one continuous conversation."
 ---

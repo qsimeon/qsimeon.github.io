@@ -57,7 +57,7 @@ work:
     year: 2026
     kind: Developer tools
     blurb: Skills and CLIs for Claude Code, including session-merge, which stitches fragmented sessions back together.
-    url: /session-merge/
+    url: /blog/session-merge/
     links:
       - { label: Code, url: "https://github.com/qsimeon/session-merge" }
     visual: terminal

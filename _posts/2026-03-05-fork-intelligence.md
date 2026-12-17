@@ -3,7 +3,7 @@ title: "Fork Intelligence: Red-Teaming the Public-Fork Hackathon Format"
 date: 2026-03-05
 permalink: /blog/fork-intelligence/
 tags: [AI, hackathon, claude-code, security, red-team, agents]
-excerpt: "At a Google DeepMind x Cactus Compute hackathon, I used Claude Code to scrape every competitor's fork, benchmark all 45 modified solutions, and synthesize a top-scoring submission from the best of them. This is a vulnerability disclosure."
+excerpt: "At a Google DeepMind x Cactus Compute hackathon, I used Claude Code to scrape every competitor's fork, benchmark all 45 modified solutions, and synthesize a 94% submission from the best of them. This is a vulnerability disclosure."
 ---
 
 This is a vulnerability disclosure for a class of competition I'll call the **public-fork hackathon**: any coding competition where participants submit by forking a public GitHub repository and pushing their solutions to their fork.
@@ -150,7 +150,7 @@ AI coding agents have gotten good enough to collapse that barrier. The prompts w
 
 The total elapsed time from "I wonder what everyone else is doing" to "I have a 94% solution synthesized from the field" was about two hours. Most of that time went to waiting for benchmarks to run.
 
-Claude Code is one of several tools that can do this. Cursor, Copilot Workspace and Windsurf could all do it too. The tooling keeps getting better and cheaper. If this was possible in two hours today, it'll be possible in thirty minutes next year.
+Claude Code is one of several tools that can do this. Cursor, GitHub Copilot and Windsurf could all do it too. The tooling keeps getting better and cheaper. If this was possible in two hours today, it'll be possible in thirty minutes next year.
 
 
 ## My Submissions

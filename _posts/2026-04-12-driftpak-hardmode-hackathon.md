@@ -162,9 +162,9 @@ The bag survived a power bank swap mid-demo because we had set up systemd user s
 
 ## Takeaways
 
-**The agent identity doc matters more than you think.** Writing out who the bag *is* (its voice, its three missions, its personality) before writing a line of code gave the whole project a coherence it would otherwise have lacked. When we were making design calls at hour 14, we kept asking "what would Driftpak do?" and getting useful answers.
+**The agent identity doc matters more than you think.** Writing out who the bag *is* (its voice, its three missions, its personality) before writing a line of code gave the whole project a coherence it would otherwise have lacked. When we were making design calls at hour 14, we kept asking "what would DriftPak do?" and getting useful answers.
 
-**The middleware pattern scales.** One Flask server feeds one agent. Adding a new sensor means adding one line to the auto-discovery registry, after which the agent's tool list grows automatically. This pattern generalizes to any hardware-AI integration where you want to swap out the reasoning layer without rewiring the hardware.
+**The middleware pattern scales.** One Flask server feeds one agent. Adding a new sensor means serving a `/docs` endpoint on it, after which the agent's tool list grows automatically. This pattern generalizes to any hardware-AI integration where you want to swap out the reasoning layer without rewiring the hardware.
 
 **Hackathon software is 80% plumbing.** The "AI" parts (the vision pipeline, the agent and the voice) took maybe four hours in total. The rest was OS setup, networking, systemd, PATH issues, a Windows bug and SSH keys. If you want to ship hardware plus AI in 24 hours, get the plumbing done first.
 

@@ -630,7 +630,7 @@
     <h2>Real-Time Neural Decoding Under Hardware Constraints</h2>
 
     <p>
-      <a href="https://brainstormhackathon.com">BrainStorm 2026</a> was a two-day brain-computer interface (BCI) hackathon hosted by <a href="https://www.precisionneuro.io/">Precision Neuroscience</a>. The company makes the Layer7 micro-ECoG array, a 1024-electrode implant on the cortical surface that is currently in clinical trials. Track 1 was built around that hardware.
+      <a href="https://brainstormhackathon.com">BrainStorm 2026</a> was a two-day brain-computer interface (BCI) hackathon hosted by <a href="https://www.precisionneuro.io/">Precision Neuroscience</a>. The company makes the Layer 7 micro-ECoG array, a 1024-electrode implant on the cortical surface that received FDA 510(k) clearance in April 2025. Track 1 was built around that hardware.
     </p>
 
     <p>
@@ -648,7 +648,7 @@
 
     <h3>The Scoring Formula</h3>
     <p>
-      The final score combined three metrics with exponential penalties. The penalties are steep: a 5 MB model scores about 12 points lower than a 1 MB model on the size component alone, and a 50ms lag scores roughly 8 points lower than a 10ms lag.
+      The final score combined three metrics with exponential penalties. The penalties are steep: a 5 MB model scores about 11 points lower than a 1 MB model on the size component alone, and a 50ms lag scores roughly 8 points lower than a 10ms lag.
     </p>
 
     <div class="chart-wrap">
@@ -686,7 +686,7 @@
         </table>
       </div>
       <p style="font-size:13px;color:var(--text-muted);margin:12px 0 0;font-family:var(--font-mono);">
-        Note: the exponential penalties on lag and size are steep. A 5 MB model instead of 1 MB costs ~12 points, and a 50ms lag instead of 10ms costs ~8 points.
+        Note: the exponential penalties on lag and size are steep. A 5 MB model instead of 1 MB costs ~11 points, and a 50ms lag instead of 10ms costs ~8 points.
       </p>
     </div>
 
@@ -700,7 +700,7 @@
   <!-- ═══ THE DATA ═══ -->
   <div class="section">
     <div class="section-label">02 · The Data</div>
-    <h2>90 Seconds of Brain Activity, 16:1 Class Imbalance</h2>
+    <h2>90 Seconds of Brain Activity, 16.5:1 Class Imbalance</h2>
 
     <p>
       The training set holds 90,386 timesteps sampled at 1000 Hz, about 90 seconds of recording, across 1024 float32 channels. The validation set adds another 22,596 samples.
@@ -849,7 +849,7 @@
 
     <h3>Step 1: PCA Channel Reduction (1024 → 32)</h3>
     <p>
-      High-density electrode arrays like the Layer7 record from 1024 channels simultaneously, and the channels differ widely in how much information they carry. On this dataset, ~250 channels account for 50% of signal power and 600 channels account for 80%. The rest is noise and correlated redundancy.
+      High-density electrode arrays like the Layer 7 record from 1024 channels simultaneously, and the channels differ widely in how much information they carry. On this dataset, ~250 channels account for 50% of signal power and 600 channels account for 80%. The rest is noise and correlated redundancy.
     </p>
     <p>
       We fit PCA on the training data and project to 32 components, which shrinks every downstream weight matrix from 1024 wide to 32 wide and reduces the parameter count and file size. The top 32 principal components (PCs) capture the most consistent covariance across the electrode array, so the noise-dominated directions are discarded. At inference, the projection is one matrix multiply.
@@ -1201,7 +1201,7 @@ model.<span class="fn">reset</span>()              <span class="cm"># clear hist
       <div class="takeaway-num">3</div>
       <div class="takeaway-body">
         <h4>Track balanced accuracy from the first epoch on imbalanced data</h4>
-        <p>With 67% of samples silent, raw accuracy and balanced accuracy diverge by 60+ percentage points. An unweighted model will converge to predicting silence. Weight the loss from the start and track the right metric, so that you see the problem while there is still time to fix it.</p>
+        <p>With 67% of samples silent, raw accuracy and balanced accuracy diverge by 56 percentage points. An unweighted model will converge to predicting silence. Weight the loss from the start and track the right metric, so that you see the problem while there is still time to fix it.</p>
       </div>
     </div>
 
