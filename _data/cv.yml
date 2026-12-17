@@ -9,10 +9,10 @@ experience:
     year: "2026–"
     short: LLM evaluation, expert-data quality, and RL environments for frontier models.
     points:
-      - Build agent-based pipelines that automatically assess the quality of STEM expert data (math, physics, chemistry, biology, computer science), cutting the time experts spend on manual review.
-      - Develop LLM-as-a-judge graders with critical and non-critical rubric checks, calibrated against expert labels (Cohen's κ, MCC), that catch defective expert data before it reaches training.
-      - Build RL environments and evaluation harnesses (Harbor, Docker) spanning software engineering, STEM reasoning, and agentic tool use, graded by automated verifiers.
-      - Write task rubrics and guidelines with STEM domain experts and deliver quality feedback to data vendors.
+      - "Certify vendor-built RL environments for post-training: run tasks in reproducible sandboxes (Harbor, Docker), trace each reward back through the model's rollout, and test verifiers for false passes, overstrict checks, and reward hacking. More than a dozen gyms, from Lean proofs to scientific research, each with a report its builders act on."
+      - "Develop LLM-as-a-judge graders for expert-written STEM data, with rubrics co-written with domain experts and calibrated to their labels, and agent pipelines that run them on every delivery: about 5× audit throughput, half the manual review."
+      - Built a pipeline that writes new LLM judges from past human audits, tested on held-out audits with the test split sealed until the method was fixed. Judges shown the experts' past findings beat rubric-only judges.
+      - Shipped an MCP server (Python) to Amazon's internal tool registry that lets coding agents manage files, with every change approved by the user and enforced by the server.
 
   - role: Research Computing Technical Staff (part-time)
     org: MIT Office of Research Computing and Data
@@ -22,7 +22,7 @@ experience:
     short: AI-agent tooling and HPC support for MIT's 3,000+ cluster users.
     points:
       - Supported MIT's 3,000+ cluster users on Slurm scheduling, Apptainer containers, and software environments; advised researchers on parallel computing and resource allocation.
-      - Built tooling for running LLM agents on MIT's supercomputers and wrote the reference recipe for deploying OpenClaw on HPC (Apptainer isolation, SSH tunneling, Lmod).
+      - "Early adopter of agents for research: got the open-source OpenClaw agent running on MIT's Engaging supercomputer (Apptainer, Slurm, SSH-tunneled dashboard) and wrote ORCD's recipe so researchers can run an agent next to their data."
       - TA'd 6 workshops on parallel programming, GPU computing (CUDA), and distributed deep learning.
 
   - role: Machine Learning Intern
@@ -30,10 +30,10 @@ experience:
     place: Menlo Park, CA
     dates: Jun – Sep 2025
     year: "2025"
-    short: Growing pretrained language models from 70M to 1.4B parameters.
+    short: Brain-inspired sparsity and growth for language models.
     points:
-      - Designed a knowledge-preserving method to grow pretrained LLMs from 70M to 1.4B parameters, with distributed multi-GPU training, W&B tracking, and automated evaluation; projected 1.5–2× compute savings.
-      - Explored sparse training for efficient LLM inference, reaching ~2× speedup on CPU and wafer-scale hardware.
+      - Ran scaling-law experiments on brain-inspired sparse LLMs (sparse weights and k-winners-take-all activations, a finer-grained alternative to mixture-of-experts) for a Cerebras collaboration, against FLOP-matched baselines.
+      - "Designed reverse distillation, a function-preserving way to grow pretrained LLMs, for Pythia from 70M to 1.4B: new weights start by writing zeros, so the larger model begins exactly where the small one left off. Multi-GPU training, W&B."
 
   - role: Graduate Researcher
     org: MIT Brain & Cognitive Sciences (Boyden Lab, McGovern Institute)
@@ -125,13 +125,13 @@ teaching:
 
 skills:
   - area: Evaluation
-    items: LLM-as-judge, rubric design, inter-annotator agreement (κ, MCC), benchmark and task design, error analysis
+    items: RL environments and verifiers, reward hacking, LLM-as-a-judge, rubrics, benchmarks, error analysis
   - area: Agents & LLMs
-    items: Claude Code and coding agents, MCP, multi-agent workflows, Anthropic / OpenAI / Gemini / Bedrock APIs
+    items: Research and coding agents, tool use, MCP, multi-agent workflows, Claude Code, LLM APIs
   - area: ML engineering
-    items: Python, PyTorch, Hugging Face, distributed multi-GPU training, Weights & Biases, scikit-learn
+    items: PyTorch, Hugging Face, distributed multi-GPU training, scaling laws, sparsity, model growth, Weights & Biases
   - area: Infrastructure
-    items: Docker, Harbor, AWS (Bedrock, S3, EC2, Lambda, Batch), Slurm/HPC, Apptainer, Linux, Git, CI
+    items: Python, Docker, Harbor, AWS, Slurm/HPC, Apptainer, Linux, Git, CI
 
 community:
   - Builder, Sundai Club weekly AI hackathons (2025 – Present)
