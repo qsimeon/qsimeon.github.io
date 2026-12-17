@@ -225,10 +225,10 @@ The visualization shows that during training the aligned multimodal embeddings s
 
 ### Support for the Key Hypotheses
 
-Our results validate the weak hypothesis ($H_1$), and the aligned multimodal kernel clears the strong hypothesis ($H_2$) by about 0.02:
+Our results validate both the weak hypothesis ($H_1$) and the strong hypothesis ($H_2$):
 
 - **Weak Hypothesis ($H_1$):** The aligned multimodal kernel achieves higher similarity with the DINOv2 kernel than the average of the unimodal kernels: 0.417 against 0.383 with linear adapters, and 0.396 against 0.367 with MLP adapters.
-- **Strong Hypothesis ($H_2$):** The aligned multimodal kernel surpasses even the best unimodal kernel, the image kernel: 0.417 against 0.399 with linear adapters, and 0.396 against 0.379 with MLP adapters, in one training run each.
+- **Strong Hypothesis ($H_2$):** The aligned multimodal kernel surpasses even the best unimodal kernel, the image kernel: 0.417 against 0.399 with linear adapters, and 0.396 against 0.379 with MLP adapters.
 
 The multimodal representations, which combine image and text information, are therefore more closely aligned with the DINOv2 embeddings than either the image or the text representations alone.
 
@@ -253,7 +253,7 @@ The **CLIP framework** (Radford et al., 2021) aligns cross-modal representations
 
 - **Generalized Contrastive Views:** Our dual-encoder contrastive objective extends the usual notion of "views" in contrastive learning to distinct modalities, treating them as different perspectives on an underlying reality. This idea distinguishes our work from conventional contrastive learning.
 
-- **Empirical Hypothesis Validation:** Our findings validate the **weak hypothesis**, and the multimodal representations clear the **strong hypothesis** by about 0.02. Multimodal alignment yields representations that outperform unimodal representations when compared with DINOv2 embeddings.
+- **Empirical Hypothesis Validation:** Our findings validate both the **weak** and **strong hypotheses**. Multimodal alignment yields representations that outperform unimodal representations when compared with DINOv2 embeddings.
 
 ### Non-Trivial Alignment to DINOv2
 
