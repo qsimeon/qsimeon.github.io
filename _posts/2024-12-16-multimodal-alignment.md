@@ -102,7 +102,7 @@ To align the representations, we use a **dual-encoder contrastive loss** inspire
 
 $$\mathcal{L}_{\text{contrastive}} = -\frac{1}{N} \sum_{i=1}^N \log \frac{\exp\left(f_\text{image}(x^{(i)}) \cdot g_\text{text}(y^{(i)}) / \tau\right)}{\sum_{j=1}^N \exp\left(f_\text{image}(x^{(i)}) \cdot g_\text{text}(y^{(j)}) / \tau\right)},$$
 
-where $\tau$ is the temperature parameter, which controls the sharpness of the similarity scores.
+where $\tau$ is the temperature parameter, which controls the sharpness of the similarity scores. Both embeddings are L2-normalized before the dot product, and in training we compute this loss in both directions (image to text and text to image) and average the two.
 
 Contrastive learning usually works with different "views" of samples from a *single modality*, generated through transformations or augmentations. We generalize this idea by treating *different modalities* (image and text) as distinct views of a **hypothesized common underlying reality**, following the Platonic Representation Hypothesis.
 
