@@ -9,10 +9,11 @@ browser.
 
 With the user's permission, given through Pinterest's own sign-in, it reads the boards and pins they choose to bring in. Those
 pins, the user's photos and their descriptions stay in their browser, and the Pinterest sign-in stays with the server on the same
-computer. None of it is sent to me or anyone else. The app's only outside requests are to Pinterest, to read the chosen boards,
-and a one-time download of the image model it runs on that computer.
+computer. None of it is sent to me. To draft a description or cut out a garment, the server sends that one photo to an online
+image service. Its only other outside requests read the Pinterest boards, secondhand listings and Whering closets the user links,
+and download an image model once.
 
-It only reads. It doesn't create, change or delete pins or boards, post for the user, show ads, or sell or share data. Signing
+It only reads. It doesn't create, change or delete pins or boards, post for the user, show ads, or sell the user's data. Signing
 out of Pinterest in Thread Studio deletes the sign-in, and the user can remove its access in Pinterest's settings at any time.
 Clearing Thread Studio's data in the browser removes everything it stored.
 
